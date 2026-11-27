@@ -1,0 +1,88 @@
+2026-11-27 16:41:59 INFO Scrape started: categories=Travel,Poetry max_pages=all details=True delay=1.0s
+2026-11-27 16:42:00 INFO robots.txt returned HTTP 404 (no restrictions published)
+2026-11-27 16:42:03 INFO Category 'Travel': 11 product(s) from 1 page(s)
+2026-11-27 16:42:04 INFO Category 'Poetry': 19 product(s) from 1 page(s)
+2026-11-27 16:42:44 INFO Scrape summary
+2026-11-27 16:42:44 INFO   categories:      2
+2026-11-27 16:42:44 INFO   listing pages:   2
+2026-11-27 16:42:44 INFO   detail pages:    30
+2026-11-27 16:42:44 INFO   products:        30
+2026-11-27 16:42:44 INFO   failed requests: 0
+2026-11-27 16:42:44 INFO   skipped items:   0
+2026-11-27 16:42:44 INFO   HTTP requests:   34 (retries: 0)
+2026-11-27 16:42:44 INFO   duration:        45.4 s
+2026-11-27 16:42:44 INFO   CSV:             sample_output\books_details_travel_poetry.csv
+2026-11-27 16:42:44 INFO   XLSX:            sample_output\books_details_travel_poetry.xlsx
+2026-11-27 16:43:13 INFO Scrape started: categories=all max_pages=all details=False delay=1.0s
+2026-11-27 16:43:14 INFO robots.txt returned HTTP 404 (no restrictions published)
+2026-11-27 16:43:17 INFO Category 'Travel': 11 product(s) from 1 page(s)
+2026-11-27 16:43:20 INFO Category 'Mystery': 32 product(s) from 2 page(s)
+2026-11-27 16:43:23 INFO Category 'Historical Fiction': 26 product(s) from 2 page(s)
+2026-11-27 16:43:29 INFO Category 'Sequential Art': 75 product(s) from 4 page(s)
+2026-11-27 16:43:30 INFO Category 'Classics': 19 product(s) from 1 page(s)
+2026-11-27 16:43:32 INFO Category 'Philosophy': 11 product(s) from 1 page(s)
+2026-11-27 16:43:35 INFO Category 'Romance': 35 product(s) from 2 page(s)
+2026-11-27 16:43:36 INFO Category 'Womens Fiction': 17 product(s) from 1 page(s)
+2026-11-27 16:43:42 INFO Category 'Fiction': 65 product(s) from 4 page(s)
+2026-11-27 16:43:45 INFO Category 'Childrens': 29 product(s) from 2 page(s)
+2026-11-27 16:43:46 INFO Category 'Religion': 7 product(s) from 1 page(s)
+2026-11-27 16:43:55 INFO Category 'Nonfiction': 110 product(s) from 6 page(s)
+2026-11-27 16:43:57 INFO Category 'Music': 13 product(s) from 1 page(s)
+2026-11-27 16:44:09 INFO Category 'Default': 152 product(s) from 8 page(s)
+2026-11-27 16:44:10 INFO Category 'Science Fiction': 16 product(s) from 1 page(s)
+2026-11-27 16:44:12 INFO Category 'Sports and Games': 5 product(s) from 1 page(s)
+2026-11-27 16:44:17 INFO Category 'Add a comment': 67 product(s) from 4 page(s)
+2026-11-27 16:44:22 INFO Category 'Fantasy': 48 product(s) from 3 page(s)
+2026-11-27 16:44:23 INFO Category 'New Adult': 6 product(s) from 1 page(s)
+2026-11-27 16:44:28 INFO Category 'Young Adult': 54 product(s) from 3 page(s)
+2026-11-27 16:44:29 INFO Category 'Science': 14 product(s) from 1 page(s)
+2026-11-27 16:44:31 INFO Category 'Poetry': 19 product(s) from 1 page(s)
+2026-11-27 16:44:32 INFO Category 'Paranormal': 1 product(s) from 1 page(s)
+2026-11-27 16:44:33 INFO Category 'Art': 8 product(s) from 1 page(s)
+2026-11-27 16:44:35 INFO Category 'Psychology': 7 product(s) from 1 page(s)
+2026-11-27 16:44:36 INFO Category 'Autobiography': 9 product(s) from 1 page(s)
+2026-11-27 16:44:38 INFO Category 'Parenting': 1 product(s) from 1 page(s)
+2026-11-27 16:44:39 INFO Category 'Adult Fiction': 1 product(s) from 1 page(s)
+2026-11-27 16:44:40 INFO Category 'Humor': 10 product(s) from 1 page(s)
+2026-11-27 16:44:42 INFO Category 'Horror': 17 product(s) from 1 page(s)
+2026-11-27 16:44:43 INFO Category 'History': 18 product(s) from 1 page(s)
+2026-11-27 16:44:46 INFO Category 'Food and Drink': 30 product(s) from 2 page(s)
+2026-11-27 16:44:47 INFO Category 'Christian Fiction': 6 product(s) from 1 page(s)
+2026-11-27 16:44:49 INFO Category 'Business': 12 product(s) from 1 page(s)
+2026-11-27 16:44:50 INFO Category 'Biography': 5 product(s) from 1 page(s)
+2026-11-27 16:44:52 INFO Category 'Thriller': 11 product(s) from 1 page(s)
+2026-11-27 16:44:53 INFO Category 'Contemporary': 3 product(s) from 1 page(s)
+2026-11-27 16:44:54 INFO Category 'Spirituality': 6 product(s) from 1 page(s)
+2026-11-27 16:44:56 INFO Category 'Academic': 1 product(s) from 1 page(s)
+2026-11-27 16:44:57 INFO Category 'Self Help': 5 product(s) from 1 page(s)
+2026-11-27 16:44:58 INFO Category 'Historical': 2 product(s) from 1 page(s)
+2026-11-27 16:45:00 INFO Category 'Christian': 3 product(s) from 1 page(s)
+2026-11-27 16:45:01 INFO Category 'Suspense': 1 product(s) from 1 page(s)
+2026-11-27 16:45:02 INFO Category 'Short Stories': 1 product(s) from 1 page(s)
+2026-11-27 16:45:04 INFO Category 'Novels': 1 product(s) from 1 page(s)
+2026-11-27 16:45:05 INFO Category 'Health': 4 product(s) from 1 page(s)
+2026-11-27 16:45:06 INFO Category 'Politics': 3 product(s) from 1 page(s)
+2026-11-27 16:45:08 INFO Category 'Cultural': 1 product(s) from 1 page(s)
+2026-11-27 16:45:09 INFO Category 'Erotica': 1 product(s) from 1 page(s)
+2026-11-27 16:45:10 INFO Category 'Crime': 1 product(s) from 1 page(s)
+2026-11-27 16:45:11 INFO Scrape summary
+2026-11-27 16:45:11 INFO   categories:      50
+2026-11-27 16:45:11 INFO   listing pages:   80
+2026-11-27 16:45:11 INFO   detail pages:    0
+2026-11-27 16:45:11 INFO   products:        1000
+2026-11-27 16:45:11 INFO   failed requests: 0
+2026-11-27 16:45:11 INFO   skipped items:   0
+2026-11-27 16:45:11 INFO   HTTP requests:   82 (retries: 0)
+2026-11-27 16:45:11 INFO   duration:        117.0 s
+2026-11-27 16:45:11 INFO   CSV:             sample_output\books_all_listing.csv
+2026-11-27 16:45:11 INFO   XLSX:            sample_output\books_all_listing.xlsx
+2026-11-27 16:45:44 INFO Compare summary
+2026-11-27 16:45:44 INFO   previous rows: 29 (sample_data\previous_snapshot_travel_poetry.csv)
+2026-11-27 16:45:44 INFO   current rows:  30 (sample_output\books_details_travel_poetry.csv)
+2026-11-27 16:45:44 INFO   price_up:      2
+2026-11-27 16:45:44 INFO   price_down:    2
+2026-11-27 16:45:44 INFO   new:           2
+2026-11-27 16:45:44 INFO   removed:       1
+2026-11-27 16:45:44 INFO   unchanged:     24
+2026-11-27 16:45:44 INFO   CSV:           sample_output\price_changes.csv
+2026-11-27 16:45:44 INFO   XLSX:          sample_output\price_changes.xlsx

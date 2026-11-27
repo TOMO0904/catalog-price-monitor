@@ -1,0 +1,8 @@
+﻿change_type,title,category,previous_price_gbp,current_price_gbp,price_diff_gbp,price_diff_pct,product_url
+price_up,A Light in the Attic,Poetry,46.52,51.77,5.25,11.3,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html
+price_up,It's Only the Himalayas,Travel,42.17,45.17,3.0,7.1,https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html
+price_down,Olio,Poetry,25.98,23.88,-2.1,-8.1,https://books.toscrape.com/catalogue/olio_984/index.html
+price_down,The Great Railway Bazaar,Travel,35.04,30.54,-4.5,-12.8,https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html
+new,Booked,Poetry,,17.49,,,https://books.toscrape.com/catalogue/booked_365/index.html
+new,Under the Tuscan Sun,Travel,,37.33,,,https://books.toscrape.com/catalogue/under-the-tuscan-sun_504/index.html
+removed,Discontinued Demo Title (invented for the demo),Poetry,19.99,,,,https://books.toscrape.com/catalogue/discontinued-demo-title_0/index.html
